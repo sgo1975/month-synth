@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mood-Synth | Sensory App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+    <div class="overlay">
+        <h1 id="title">Mood-Synth</h1>
+        <p>Space: Freeze | Click: Play</p>
+    </div>
+    
+    <div class="wave-selector">
+        <button class="active" data-wave="sawtooth">Saw</button>
+        <button data-wave="sine">Sine</button>
+        <button data-wave="square">Square</button>
+        <button data-wave="triangle">Tri</button>
+    </div>
+
+    <canvas id="visualizer"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
